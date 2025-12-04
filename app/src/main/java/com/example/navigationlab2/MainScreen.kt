@@ -63,6 +63,9 @@ fun NavigationHost(
         composable(AppDestinations.HOME.route) {
             HomeNavigationHost()
         }
+        composable(AppDestinations.PRODUCTS.route) {
+            ProductListScreen()
+        }
         composable(AppDestinations.SETTINGS.route) {
             SettingsScreen()
         }

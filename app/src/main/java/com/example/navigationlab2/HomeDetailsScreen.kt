@@ -97,7 +97,6 @@ fun HomeDetailsScreen(
 
             Spacer(modifier = Modifier.height(24.dp))
 
-            // Картка з RadioButton
             Card(
                 modifier = Modifier.fillMaxWidth(),
                 colors = CardDefaults.cardColors(

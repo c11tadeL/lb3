@@ -3,6 +3,7 @@ package com.example.navigationlab2
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.Settings
+import androidx.compose.material.icons.filled.ShoppingCart
 import androidx.compose.ui.graphics.vector.ImageVector
 
 enum class AppDestinations(
@@ -11,6 +12,7 @@ enum class AppDestinations(
     val route: String
 ) {
     HOME("Головна", Icons.Filled.Home, "home"),
+    PRODUCTS("Продукти", Icons.Filled.ShoppingCart, "products"),
     SETTINGS("Налаштування", Icons.Filled.Settings, "settings")
 }
 
