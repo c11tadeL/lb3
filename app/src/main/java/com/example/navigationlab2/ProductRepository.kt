@@ -35,4 +35,12 @@ class ProductRepository {
             )
         )
     }
+
+    fun getPromotions(): List<Promotion> {
+        return listOf(
+            Promotion(1, "Літній розпродаж!", "Знижка на всі фрукти", 15, "🔥"),
+            Promotion(2, "Акція тижня", "Овочі за пів ціни", 50, "⭐"),
+            Promotion(3, "Бонус", "Купи 2 - отримай 1 у подарунок", 33, "🎁")
+        )
+    }
 }
